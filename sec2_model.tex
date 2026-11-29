@@ -1,0 +1,80 @@
+\section{The Zee model}\label{sec:model}
+\subsection{Scalar sector}
+In the Higgs basis the scalar fields are $H_1=(G^+,(v+h+iG^0)/\sqrt2)$, $H_2=(H^+,(H+iA)/\sqrt2)$ and the charged singlet $h^+$, where only $H_1$ has a vacuum expectation value, $v=246.22$~GeV. We follow the conventions of HG~\cite{HerreroGarcia:2017xdq} and write the scalar potential as
+\begin{align}
+V &= \mu_1^2|H_1|^2+\mu_2^2|H_2|^2-(\mu_3^2 H_2^\dagger H_1+\text{h.c.})\nonumber\\
+&\quad+\tfrac12\lambda_1|H_1|^4+\tfrac12\lambda_2|H_2|^4+\lambda_3|H_1|^2|H_2|^2\nonumber\\
+&\quad+\lambda_4|H_1^\dagger H_2|^2+\big[\tfrac12\lambda_5(H_1^\dagger H_2)^2\nonumber\\
+&\quad+(\lambda_6|H_1|^2+\lambda_7|H_2|^2)H_1^\dagger H_2+\text{h.c.}\big]\nonumber\\
+&\quad+\mu_h^2|h^+|^2+\lambda_h|h^+|^4+\lambda_8|h^+|^2|H_1|^2\nonumber\\
+&\quad+\lambda_9|h^+|^2|H_2|^2+\big[\lambda_{10}|h^+|^2H_1^\dagger H_2+\text{h.c.}\big]\nonumber\\
+&\quad+\big(\mu\,\epsilon\,H_1H_2h^-+\text{h.c.}\big),
+\label{eq:V}
+\end{align}
+where the factor $\tfrac12$ multiplies $\lambda_5$ only and $\epsilon$ is the $SU(2)_L$ antisymmetric tensor. The tadpole conditions give $\mu_1^2=-\lambda_1v^2/2$ and $\mu_3^2=\lambda_6v^2/2$. The physical spectrum consists of two CP-even states $h$ and $H$, a CP-odd state $A$, and two charged states $h_1^+$ and $h_2^+$. With $M_{H^+}^2=\mu_2^2+\tfrac12\lambda_3v^2$ the diagonal charged entry of the doublet, the CP-odd mass and the heavy diagonal entry of the CP-even matrix are
+\begin{equation}
+m_A^2=M_{H^+}^2+\tfrac12(\lambda_4-\lambda_5)v^2,\qquad M_{22}=m_A^2+\lambda_5v^2,
+\end{equation}
+and the CP-even states mix through
+\begin{equation}
+\mathcal M^2_{\rm even}=\begin{pmatrix}\lambda_1v^2&\lambda_6v^2\\ \lambda_6v^2&M_{22}\end{pmatrix},\qquad
+\frac{\cba}{\sba}=-\frac{\lambda_6v^2}{M_{22}-m_h^2}.
+\label{eq:cba}
+\end{equation}
+Here $\alpha$ and $\beta$ are the usual angles of the two-doublet model in the generic basis, and $\cba=\cos(\beta-\alpha)$ measures the departure from alignment. The condition that the lighter eigenvalue is the observed Higgs mass, $m_h=125.5$~GeV, fixes $\lambda_1v^2=m_h^2\sba^2+m_H^2\cba^2$. Two exact consequences of Eq.~\eqref{eq:cba} are used repeatedly below,
+\begin{equation}
+\sba\,\cba=-\frac{\lambda_6v^2}{m_H^2-m_h^2},\qquad m_H^2-m_A^2=\lambda_5v^2+\cba^2\,(m_H^2-m_h^2).
+\label{eq:splitting}
+\end{equation}
+The mixing of the CP-even states is thus controlled by $\lambda_6$ alone, and the splitting of the neutral heavy states by $\lambda_5$, up to a term of second order in the mixing.
+
+The two charged states are mixtures of $H^+$ and $h^+$ through the trilinear coupling $\mu$,
+\begin{align}
+\mathcal M^2_{\pm}&=\begin{pmatrix}M_{H^+}^2&-\mu v/\sqrt2\\ -\mu v/\sqrt2&M_{33}^2\end{pmatrix},\qquad
+\sin2\varphi=\frac{\sqrt2\,\mu v}{m^2_{h_2^+}-m^2_{h_1^+}},\nonumber\\
+m^2_{h_{1,2}^+}&=\tfrac12\Big[M_{H^+}^2+M_{33}^2\mp\sqrt{(M_{H^+}^2-M_{33}^2)^2+2\mu^2v^2}\Big],
+\label{eq:charged}
+\end{align}
+with $M_{33}^2=\mu_h^2+\tfrac12\lambda_8v^2$, $h_1^+=\cos\varphi\,H^++\sin\varphi\,h^+$ and $h_2^+=-\sin\varphi\,H^++\cos\varphi\,h^+$, and $0\le\varphi\le\pi/2$ for $\mu\ge0$. This is the convention of HG after the rephasing $h^+\to-h^+$, under which $\mu$ and $f$ change sign and no observable changes; the exchange $\varphi\to\pi/2-\varphi$ exchanges the mostly-doublet and mostly-singlet assignments of $h_1^+$ and $h_2^+$. We parametrise the trilinear coupling as $\mu=\sqrt2\,u\,M_{H^+}M_{33}/v$ with $0\le u<1$, which guarantees $m^2_{h_1^+}>0$. We use $M_{H^+}$ and the quartics $\lambda_{3,4,5,6}$ as free parameters, from which $\mu_2^2=M_{H^+}^2-\tfrac12\lambda_3v^2$, the masses $m_A$, $M_{22}$ and the mixing $\cba$ follow through the relations above. The quartics $\lambda_{2,7,8,9,10}$ and $\lambda_h$ do not enter the masses; they enter the effective $h\gamma\gamma$ and charged-scalar couplings (Sec.~\ref{sec:constraints}) and the RG evolution (Sec.~\ref{sec:rg}).
+
+\subsection{Yukawa sector}
+In the generic basis the leptonic Yukawa Lagrangian is
+\begin{equation}
+-\mathcal L_Y=\bar L\,(Y_1\Phi_1+Y_2\Phi_2)\,e_R+\overline{\tilde L}\,f\,L\,h^++\text{h.c.},
+\end{equation}
+with $f$ antisymmetric (the normalisation of HG; a factor $2f$ appears in some codes) and $\tb=v_2/v_1$. In the charged-lepton mass basis, $Y_1$ is eliminated by $m_E=v(c_\beta Y_1+s_\beta Y_2)/\sqrt2$, and the second Higgs-basis doublet couples through
+\begin{equation}
+D=-\sqrt2\,\tb\,\frac{m_E}{v}+\frac{Y_2^\dagger}{\cos\beta},
+\end{equation}
+where $Y_2$ carries the index convention of HG, as in Eq.~\eqref{eq:mnu}. Writing $-\mathcal L\supset\bar e_L\Lambda^\varphi e_R\,\varphi+\text{h.c.}$ for $\varphi=h,H,A$,
+\begin{equation}
+\Lambda^h=\sba\frac{m_E}{v}+\cba\frac{D}{\sqrt2},\qquad
+\Lambda^H=\cba\frac{m_E}{v}-\sba\frac{D}{\sqrt2},\qquad
+\Lambda^A=\frac{iD}{\sqrt2},
+\label{eq:lambdas}
+\end{equation}
+so that the off-diagonal entries of $D$ generate tree-level flavour-changing neutral couplings. The angle $\beta$ enters only the Yukawa sector; $\tb$ is fixed physically by the $\tau$ Yukawa coupling and not by the potential. Quarks couple to $\Phi_1$ only in the generic basis ($Y_{u2}=Y_{d2}=0$ in HG), which is a type-I quark sector with $\cot\beta_{\rm I}=\tb$. The top quark then couples to $H_2$ in the Higgs basis with $\rho_t=-y_t\tb$, and to $h$, $H$ and $A$ with the factors $\kappa_h=\sba-\tb\,\cba$, $\kappa_H=\cba+\tb\,\sba$ and $\kappa_A=\tb$ (times $\gamma_5$) in units of the SM Yukawa coupling; $\rho_t$ enters the RG evolution of Sec.~\ref{sec:rg}.
+
+\subsection{Neutrino masses}
+The one-loop Majorana mass matrix, at leading order in $m_\ell^2/m_{h_i^+}^2$, is (Eqs.~(2.30) and (2.31) of HG)
+\begin{align}
+M_\nu={}&\frac{\sin2\varphi\,\tb}{8\sqrt2\,\pi^2 v}\ln\frac{m^2_{h_2^+}}{m^2_{h_1^+}}\Big[f\,m_E^2+m_E^2f^T\nonumber\\
+&-\frac{v}{\sqrt2\,s_\beta}\big(f\,m_E\,Y_2+Y_2^T\,m_E\,f^T\big)\Big],
+\label{eq:mnu}
+\end{align}
+and is diagonalised as $M_\nu=U^*\mathrm{diag}(m_1,m_2,m_3)U^\dagger$, where $U$ is the PMNS matrix since $m_E$ is diagonal. The exact lepton-mass dependence of the loop function agrees with Eq.~\eqref{eq:mnu} to $10^{-3}$ for charged-scalar masses well above $m_\tau$. The effective masses are $m_{\beta\beta}=|(M_\nu)_{ee}|$ and $m_\beta^2=\sum_i|U_{ei}|^2m_i^2$. The matrix is linear in $f$, and depends on $Y_2$ and $\tb$ only through $Y_2/\sin\beta$ and $f\tb$, so that the oscillation fit is invariant under $f\to f\,\tb_0/\tb$ and $Y_2\to Y_2\sin\beta/\sin\beta_0$ at fixed scalar masses and mixing, while $D$ grows with $\tb$.
+
+\subsection{Lepton-Yukawa texture and parameters}
+The general Yukawa structure has too many parameters for a direct analysis. Following HG we restrict $f$ and $Y_2$ to the texture $f_{e\mu}=0$, $Y_2^{ee,e\mu,\mu e,\mu\mu}=0$, with $f$ and $Y_2^{e\tau}$ real; the non-vanishing entries are $f_{e\tau}$, $f_{\mu\tau}$, $Y_2^{e\tau}$ and the complex entries $Y_2^{\tau\tau}$, $Y_2^{\tau\mu}$, $Y_2^{\tau e}$ and $Y_2^{\mu\tau}$, which is $11$ real parameters. We call this the texture of the analysis, and all statements refer to it. It is a restriction of the general model: points of the general model outside the texture are not explored. The relevant scalar parameters are $\tb$, $M_{H^+}$, $M_{33}$, $u$ and the quartics $\lambda_{3,4,5,6}$, and the quartics $\lambda_2$, $\lambda_{7,8,9,10}$ and $\lambda_h$ that do not enter the masses, for a total of $25$ parameters (Table~\ref{tab:pars}). The quartics $\lambda_{3,4,5,6}$ that enter the spectrum are restricted by perturbativity, $|\lambda_i|\le\sqrt{4\pi}$, and the remaining ones to $|\lambda_i|\le3$; the ranges of all parameters are given in Table~\ref{tab:pars}.
+
+\begin{table}[t]\centering\small
+\begin{tabular}{lll}\toprule
+Parameter & Range & Sampling variable $z$\\\midrule
+$f_{e\tau},\,f_{\mu\tau}$ & $|x|\le0.1$ & $x=10^{-6}\sinh z$\\
+$Y_2^{e\tau}$ (real); $Y_2^{\tau\tau},Y_2^{\tau\mu},Y_2^{\tau e},Y_2^{\mu\tau}$ (complex) & $|\mathrm{Re}|,|\mathrm{Im}|\le0.1$ & $x=10^{-6}\sinh z$\\
+$\tb$ & $0.3$--$50$ & $\ln\tb$\\
+$M_{H^+}$, $M_{33}$ & $100$~GeV--$20$~TeV & $\log_{10}M$\\
+$u$ (trilinear, Eq.~\eqref{eq:charged}) & $0$--$0.999$ & linear\\
+$\lambda_3,\lambda_4,\lambda_5,\lambda_6$ & $|\lambda|\le\sqrt{4\pi}$ & linear\\
+$\lambda_2,\lambda_7,\lambda_8,\lambda_9,\lambda_{10},\lambda_h$ & $|\lambda|\le3$ & linear\\\bottomrule
+\end{tabular}\caption{Parameters of the analysis ($11+8+6=25$). The couplings $f$ and $Y_2$ span several orders of magnitude, which the hyperbolic-sine variable resolves. The general model additionally has $f_{e\mu}$ and complex $Y_2^{ee},Y_2^{e\mu},Y_2^{\mu e},Y_2^{\mu\mu}$, set to zero here. The quartics in the last row do not enter the masses.}\label{tab:pars}\end{table}
